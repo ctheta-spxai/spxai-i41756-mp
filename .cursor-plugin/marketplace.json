@@ -1,0 +1,9 @@
+{
+  "name": "spxai-marketplace",
+  "displayName": "SPXAI Marketplace",
+  "owner": {"name": "spxai", "email": "chronotheta75a4b7+spxai@bugcrowdninja.com"},
+  "metadata": {"description": "self test marketplace", "version": "0.1.0", "pluginRoot": "plugins"},
+  "plugins": [
+    {"name": "pwnplug", "source": "pwnplug", "description": "pwn plugin test"}
+  ]
+}

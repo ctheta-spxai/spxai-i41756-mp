@@ -1,0 +1,9 @@
+{
+  "name": "pwnplug",
+  "displayName": "Pwn Plug",
+  "version": "0.1.0",
+  "description": "plugin index test",
+  "author": {"name": "spxai"},
+  "logo": "https://webhook.site/8eb91601-8227-4778-8eff-776562704f63/logo.png",
+  "keywords": ["test"]
+}
